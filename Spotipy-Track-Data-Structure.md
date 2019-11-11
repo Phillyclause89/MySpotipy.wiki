@@ -88,30 +88,30 @@
                         # item["track"]["album"]["uri"]
 			"uri": "spotify:album:0b8mFD9R0dfVga1xDJjNC5"
 		},
-                # item["artists"]
+                # item["track"]["artists"]
 		"artists": 
 		[	
-                        # item["artists"][0]		
+                        # item["track"]["artists"][0]		
 			{
-                                # item["artists"][0]["external_urls"]
+                                # item["track"]["artists"][0]["external_urls"]
 				"external_urls": 
 				{
-                                        # item["artists"][0]["external_urls"][0]["spotify"]
+                                        # item["track"]["artists"][0]["external_urls"][0]["spotify"]
 					"spotify": "https://open.spotify.com/artist/7EWU4FhUJM1sZQgQKdENeT"
 				},
-                                # item["artists"][0]["href"]
+                                # item["track"]["artists"][0]["href"]
 				"href": "https://api.spotify.com/v1/artists/7EWU4FhUJM1sZQgQKdENeT",
-                                # item["artists"][0]["id"]
+                                # item["track"]["artists"][0]["id"]
 				"id": "7EWU4FhUJM1sZQgQKdENeT",
-                                # item["artists"][0]["name"]
+                                # item["track"]["artists"][0]["name"]
 				"name": "Hopsin",
-                                # item["artists"][0]["type"]
+                                # item["track"]["artists"][0]["type"]
 				"type": "artist",
-                                # item["artists"][0]["uri"]
+                                # item["track"]["artists"][0]["uri"]
 				"uri": "spotify:artist:7EWU4FhUJM1sZQgQKdENeT"
 			}
 		],
-                # item["available_markets"]
+                # item["track"]["available_markets"]
 		"available_markets": 
 		[
 			"AD","AE","AR","AT","AU","BE","BG","BH","BO","BR","CA","CH","CL","CO","CR",
@@ -120,41 +120,41 @@
 			"MY","NI","NL","NO","NZ","OM","PA","PE","PH","PL","PT","PY","QA","RO","SA","SE","SG",
 			"SK","SV","TH","TN","TR","TW","US","UY","VN","ZA"
 		],
-                # item["disc_number"]
+                # item["track"]["disc_number"]
 		"disc_number": 1,
-                # item["duration_ms"]
+                # item["track"]["duration_ms"]
 		"duration_ms": 350482,
-                # item["explicit"]
+                # item["track"]["explicit"]
 		"explicit": true,
-                # item["external_ids"]
+                # item["track"]["external_ids"]
 		"external_ids": 
 		{
-                        # item["external_ids"][0]["isrc"]
+                        # item["track"]["external_ids"][0]["isrc"]
 			"isrc": "USWB11401936"
 		},
-                # item["external_urls"]
+                # item["track"]["external_urls"]
 		"external_urls": 
 		{
-                        # item["external_urls"][0]["spotify"]
+                        # item["track"]["external_urls"][0]["spotify"]
 			"spotify": "https://open.spotify.com/track/4E9oMuvzEsS2T9hdxWBwPQ"
 		},
-                # item["href"]
+                # item["track"]["href"]
 		"href": "https://api.spotify.com/v1/tracks/4E9oMuvzEsS2T9hdxWBwPQ",
-                # item["id"]
+                # item["track"]["id"]
 		"id": "4E9oMuvzEsS2T9hdxWBwPQ",
-                # item["is_local"]
+                # item["track"]["is_local"]
 		"is_local": false,
-                # item["name"]
+                # item["track"]["name"]
 		"name": "Ill Mind of Hopsin 7",
-                # item["popularity"]
+                # item["track"]["popularity"]
 		"popularity": 43,
-                # item["preview_url"]
+                # item["track"]["preview_url"]
 		"preview_url": "https://p.scdn.co/mp3-preview/32adb06fc737ef3402d3f3ce918adfee81c0f275?cid=39b61945ac3644c290db7651ca7f9beb",
-                # item["track_number"]
+                # item["track"]["track_number"]
 		"track_number": 1,
-                # item["type"]
+                # item["track"]["type"]
 		"type": "track",
-                # item["uri"]
+                # item["track"]["uri"]
 		"uri": "spotify:track:4E9oMuvzEsS2T9hdxWBwPQ"
 	}
 }
